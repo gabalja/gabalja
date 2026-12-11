@@ -1,7 +1,7 @@
-## Hi, I'm Uiseong Sohn (Eugene)
+## Hi, I'm Uiseong Sohn
 
 Cloud & DevOps engineer with a backend background.
-I build and run infrastructure on AWS, GCP and Azure, and I'm growing toward platform engineering with Kubernetes, Terraform and Go.
+I build and run infrastructure on AWS, GCP and Azure, and I'm growing toward platform engineering with Kubernetes and Terraform.
 
 ### Highlights
 
@@ -23,7 +23,6 @@ I build and run infrastructure on AWS, GCP and Azure, and I'm growing toward pla
 - Google Associate Cloud Engineer
 - HashiCorp Certified: Terraform Associate (003)
 - KCNA: Kubernetes and Cloud Native Associate
-- Preparing for CKA
 
 Badges on [Credly](https://www.credly.com/users/uiseong-sohn)
 
@@ -35,7 +34,7 @@ Badges on [Credly](https://www.credly.com/users/uiseong-sohn)
 | IaC & Containers | Terraform · Docker · Kubernetes |
 | CI/CD | Jenkins · GitHub Actions · AWS CodePipeline |
 | Backend | Java · Spring Boot · Kafka · Redis · MongoDB · MySQL |
-| Learning | Go · Prometheus · Grafana · FinOps |
+| Learning | Prometheus · Grafana · FinOps |
 
 ### Now
 
