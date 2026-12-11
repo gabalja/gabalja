@@ -38,7 +38,7 @@ Badges on [Credly](https://www.credly.com/users/uiseong-sohn)
 
 ### Now
 
-- MS AI SCHOOL, 11th cohort (Oct 2026 –)
+- MS AI SCHOOL, 11th cohort (Sep 2026 –)
 - Studying for CKA
 
 ### Contact
