@@ -28,13 +28,13 @@ Badges on [Credly](https://www.credly.com/users/uiseong-sohn)
 
 ### Tech
 
-| | |
-| --- | --- |
-| Cloud | AWS · GCP · Azure |
-| IaC & Containers | Terraform · Docker · Kubernetes |
-| CI/CD | Jenkins · GitHub Actions · AWS CodePipeline |
-| Backend | Java · Spring Boot · Kafka · Redis · MongoDB · MySQL |
-| Learning | Prometheus · Grafana · FinOps |
+<table>
+  <tr><td>Cloud</td><td>AWS, GCP, Azure</td></tr>
+  <tr><td>IaC &amp; Containers</td><td>Terraform, Docker, Kubernetes</td></tr>
+  <tr><td>CI/CD</td><td>Jenkins, GitHub Actions, AWS CodePipeline</td></tr>
+  <tr><td>Backend</td><td>Java, Spring Boot, Kafka, Redis, MongoDB, MySQL</td></tr>
+  <tr><td>Learning</td><td>Prometheus, Grafana, FinOps</td></tr>
+</table>
 
 ### Now
 
